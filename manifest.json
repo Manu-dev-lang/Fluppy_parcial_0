@@ -1,0 +1,21 @@
+{
+  "name": "Fluppy Penguin: Naoya Edition",
+  "short_name": "Fluppy Penguin",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#1a2a44", 
+  "theme_color": "#00aaff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icono.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
